@@ -7,7 +7,7 @@ pipeline {
             steps {
                 deleteDir()   // 🔥 ensures no stale code
                 git branch: 'main',
-                    url: 'https://github.com/Sammaiah-Guguloth/pipeline-laxmi-sir.git'
+                    url: 'https://github.com/Sammaiah-Guguloth/k8s-node-app.git'
             }
         }
 
